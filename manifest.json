@@ -1,0 +1,18 @@
+{
+  "name": "Caça-Cliques de Natal: O Labirinto do Checkout",
+  "short_name": "Labirinto Natal",
+  "description": "Jogo educativo de prevenção a golpes em lojas falsas, anúncios patrocinados e brindes de Natal.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {
+      "src": "./assets/capa-jogo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
